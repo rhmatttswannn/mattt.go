@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>{{.Tajuk}}</title>
+  <link rel="stylesheet" href="/aset/gaya.css">
+</head>
+<body>
+  <main class="kad">
+    <h1>{{.Tajuk}}</h1>
+    <p>Pengguna: <strong>{{.Pengguna}}</strong></p>
+    <ul>
+      {{range .Topik}}
+      <li>{{.}}</li>
+      {{else}}
+      <li>Tiada topik lagi.</li>
+      {{end}}
+    </ul>
+  </main>
+</body>
+</html>

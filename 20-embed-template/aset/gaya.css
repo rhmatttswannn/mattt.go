@@ -1,0 +1,13 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f7fa;
+  padding: 2rem;
+}
+
+.kad {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
